@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Forge Lab — разработка программного обеспечения на заказ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0F1E"/>
+      <stop offset="0.55" stop-color="#111A2E"/>
+      <stop offset="1" stop-color="#1B2740"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A18"/>
+      <stop offset="1" stop-color="#FFC46B"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7A18"/>
+      <stop offset="1" stop-color="#FF4D00"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+
+  <circle cx="1080" cy="150" r="200" fill="#FF7A18" opacity="0.07"/>
+  <circle cx="1080" cy="150" r="120" fill="#FF7A18" opacity="0.06"/>
+
+  <g transform="translate(1010,60)">
+    <path d="M120 0 L208 50 L208 150 L120 200 L32 150 L32 50 Z" fill="none" stroke="url(#mark)" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M120 34 L180 69 L180 139 L120 174 L60 139 L60 69 Z" fill="url(#mark)" opacity="0.13"/>
+    <path d="M78 118 L120 96 L162 118 L120 140 Z" fill="url(#acc)"/>
+    <rect x="112" y="72" width="16" height="22" rx="3" fill="url(#acc)"/>
+    <circle cx="120" cy="60" r="7" fill="#FFC46B"/>
+  </g>
+
+  <text x="96" y="146" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="74" font-weight="700" fill="#FFFFFF" letter-spacing="3">FORGE LAB</text>
+  <text x="98" y="198" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="27" fill="#AEBBD6">Разработка программного обеспечения на заказ</text>
+
+  <rect x="96" y="226" width="132" height="5" rx="2.5" fill="url(#acc)"/>
+
+  <text x="98" y="272" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="19" fill="#7F8CA8" letter-spacing="0.5">сайты · приложения · боты · нейросети · автоматизация</text>
+</svg>
